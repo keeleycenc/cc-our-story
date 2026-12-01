@@ -12,6 +12,7 @@
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
 		<!-- 直接锁定原生 SQLite 绑定版本，避免传递引用带进有漏洞的旧版 -->
+		<PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="11.0.0" />
 		<PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="$(SQLitePCLRawVersion)" />
 	</ItemGroup>
 
