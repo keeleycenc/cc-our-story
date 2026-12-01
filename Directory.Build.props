@@ -24,8 +24,8 @@
 
 	<!-- 所有项目共用同一套包版本，升级时只改这里 -->
 	<PropertyGroup>
-		<MicrosoftExtensionsVersion>10.0.12</MicrosoftExtensionsVersion>
-		<EntityFrameworkVersion>10.0.12</EntityFrameworkVersion>
+		<MicrosoftExtensionsVersion>11.0.0</MicrosoftExtensionsVersion>
+		<EntityFrameworkVersion>10.0.15</EntityFrameworkVersion>
 		<SQLitePCLRawVersion>3.0.5</SQLitePCLRawVersion>
 		<MarkdigVersion>1.4.0</MarkdigVersion>
 		<MailKitVersion>4.18.1</MailKitVersion>
