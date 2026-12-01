@@ -18,7 +18,7 @@ COPY src/ src/
 RUN dotnet publish src/OurStory.Web/OurStory.Web.csproj -c Release -o /app --no-restore
 
 # ---- 运行 ---------------------------------------------------------------
-FROM mcr.microsoft.com/dotnet/aspnet:10.0
+FROM mcr.microsoft.com/dotnet/aspnet:11.0
 
 # tzdata：站点时区靠它解析，缺了它 Asia/Shanghai 会静默退回 UTC，
 #         「今天」和「相恋第 N 天」就会差上几个小时
