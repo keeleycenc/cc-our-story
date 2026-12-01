@@ -3,7 +3,7 @@
 # 内置前端完全够用，基础镜像走 mcr.microsoft.com，不经过 Docker Hub。
 
 # ---- 构建 ---------------------------------------------------------------
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 
 # 先只拷贝工程描述文件，依赖没变时这一层能命中缓存
